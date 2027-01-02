@@ -1,0 +1,19 @@
+{
+  "date": "2027-01-02",
+  "economy": [
+    {"keyword": "케이뱅크 만보기", "source": "Creator Advisor 비즈니스·경제 인기 유입 검색어 2027-01-01"},
+    {"keyword": "토스 코카콜라 이벤트", "source": "Creator Advisor 비즈니스·경제 인기 유입 검색어 2027-01-01"},
+    {"keyword": "케이뱅크 돈나무", "source": "Creator Advisor 비즈니스·경제 인기 유입 검색어 2027-01-01"},
+    {"keyword": "청년미래적금", "source": "Creator Advisor 비즈니스·경제 인기 유입 검색어 2027-01-01"},
+    {"keyword": "2027 민생지원금", "source": "Creator Advisor 비즈니스·경제 인기 유입 검색어 2027-01-01"}
+  ],
+  "living": [
+    {"keyword": "배달용기 세척", "source": "네이버홈 리빙푸드 숏텐츠 순서"},
+    {"keyword": "토끼팬케익 달인", "source": "네이버홈 리빙푸드 숏텐츠 순서"},
+    {"keyword": "이케아 텍 제거 방법", "source": "네이버홈 리빙푸드 숏텐츠 순서"},
+    {"keyword": "해외 계란후라이 먹는 법", "source": "네이버홈 리빙푸드 숏텐츠 순서"},
+    {"keyword": "물티슈 200% 활용법", "source": "네이버홈 리빙푸드 숏텐츠 순서"}
+  ],
+  "car": [],
+  "note": "car 수집 금지 지시에 따라 빈 배열. economy는 Creator Advisor 최신 제공일 2027-01-01 데이터, living은 네이버홈 리빙푸드 숏텐츠 순서 TOP5. 유튜브는 보조 참고만 하고 키워드에 반영하지 않음."
+}
